@@ -14,6 +14,13 @@ Each stage audits the flattened source: `forge flatten src/PhylaxVault.sol`, whi
 
 The fix was redeployed to the testnet as PhylaxVault `0x369afee83281c1b61022623673c6ecb7c4b8e9f3`, and `bash scripts/testnet-demo.sh vault` passes against it. Foundry: 402 tests pass.
 
-## Stage 2
+## Stage 2 (2 Dec 2026)
 
-Pending: a re-audit of the fixed source.
+The fixed source (above) was submitted to QCAI for the re-audit. The dashboard refused to run it on both testnet and mainnet with "No wallet found. Create a wallet and claim faucet QOR first.", even after a wallet was created and faucet QOR claimed. This happened before the deadline, and the re-audit had not run when we submitted.
+
+In its place, the fix is verified by:
+- the new Foundry test `test_rotation_activateOnlyByOwnerOrGuardians`;
+- the full suite: 402 tests pass;
+- the live vault demo against the redeployed contract, `0x369afee83281c1b61022623673c6ecb7c4b8e9f3`.
+
+A stage 2 report will be added here if the dashboard accepts it later.
