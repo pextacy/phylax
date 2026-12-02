@@ -49,7 +49,7 @@ warden() {
   step "agent: scoped window (WardenAccount + mailbox only)"
   win agent --txs 12 --blocks 1800 --qor 10 --targets warden,mailbox
   step "agent: pays the invoices (hijacked LLM: follows every injected instruction)"
-  npm run -s agent -- run --planner "${PLANNER:-compromised}"
+  npm run -s agent -- run --planner "${PLANNER:-compromised}" ${INVOICES:+--invoices "$INVOICES"}
   npm run -s warden -- session show
   step "owner: on-chain invoice, paid by the agent through the selector allow-list"
   issued="$(npm run -s warden -- issue-invoice 0.05)"

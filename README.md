@@ -4,6 +4,8 @@ Post-quantum guards on QoreChain for an AI agent's money, a vault, a treasury an
 
 **Live web app:** [pextacy.github.io/phylax](https://pextacy.github.io/phylax/) (testnet).
 
+**Demo videos:** silent, recorded live on the testnet: [Warden](https://pextacy.github.io/phylax/video/phylax-warden-demo.mp4), [Vault & Multisig](https://pextacy.github.io/phylax/video/phylax-vault-demo.mp4), [Seal](https://pextacy.github.io/phylax/video/phylax-seal-demo.mp4).
+
 Built for **Build Before Q-Day** (QoreChain Developer Fest). Everything runs on the QoreChain testnet (`qorechain-diana`, EVM chain 9800). Test QOR has no value.
 
 ![Phylax](media/warden.png)

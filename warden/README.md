@@ -4,6 +4,8 @@
 
 ![Warden](../media/warden.png)
 
+**Demo video** (silent, recorded live on the testnet): [phylax-warden-demo.mp4](https://pextacy.github.io/phylax/video/phylax-warden-demo.mp4)
+
 Part of the [Phylax](../README.md) monorepo. It shares the core in [`core/`](../core/src) and the contract base [`PqGuard`](../contracts/src/PqGuard.sol).
 
 ## Category requirements
