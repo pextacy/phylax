@@ -2,6 +2,8 @@
 
 Post-quantum guards on QoreChain for an AI agent's money, a vault, a treasury and private mail. Every action that matters needs an **ML-DSA-87** signature, and the chain checks it with the `pqcVerify` precompile against the key the signer registered. A stolen secp256k1 key, or a future quantum computer that breaks one, is not enough to move funds or change rules.
 
+**Live web app:** [pextacy.github.io/phylax](https://pextacy.github.io/phylax/) (testnet).
+
 Built for **Build Before Q-Day** (QoreChain Developer Fest). Everything runs on the QoreChain testnet (`qorechain-diana`, EVM chain 9800). Test QOR has no value.
 
 ![Phylax](media/warden.png)
