@@ -1,0 +1,44 @@
+{
+  "name": "phylax",
+  "private": true,
+  "type": "module",
+  "description": "Phylax: post-quantum guardians for AI agents, vaults and messages on QoreChain",
+  "license": "MIT",
+  "workspaces": [
+    "core",
+    "warden",
+    "vault",
+    "seal",
+    "web"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "abi": "node core/scripts/gen-abi.mjs",
+    "phylax": "tsx core/src/node/cli.ts",
+    "warden": "tsx warden/src/cli.ts",
+    "agent": "tsx warden/src/agent.ts",
+    "watch": "tsx warden/src/watchtower.ts",
+    "vault": "tsx vault/src/cli.ts",
+    "seal": "tsx seal/src/cli.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "web": "npm run dev -w @phylax/web",
+    "web:build": "npm run build -w @phylax/web",
+    "test": "node --import tsx --test test/*.test.ts",
+    "test:contracts": "cd contracts && forge test",
+    "multisig": "tsx vault/src/multisig.ts",
+    "doctor": "tsx core/src/node/cli.ts doctor",
+    "ext": "tsx tools/src/cli.ts",
+    "deploy:suite": "tsx core/src/node/deploy-suite.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.4.0",
+    "@noble/ciphers": "^2.4.0"
+  }
+}

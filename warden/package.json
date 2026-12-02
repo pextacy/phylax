@@ -1,0 +1,12 @@
+{
+  "name": "@phylax/warden",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@phylax/core": "*",
+    "@anthropic-ai/sdk": "latest",
+    "zod": "latest"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "network": "testnet",
+  "testnet": {
+    "name": "QoreChain testnet (diana)",
+    "cosmosChainId": "qorechain-diana",
+    "evmChainId": 9800,
+    "rest": "https://api-testnet.qore.host",
+    "rpc": "https://rpc-testnet.qore.host",
+    "evmRpc": "https://evm-testnet.qore.host",
+    "explorerTx": "https://explore.qore.network/tx/",
+    "explorerAddress": "https://explore.qore.network/address/",
+    "faucet": "https://dashboard.qorechain.io/faucet",
+    "baseFeeGwei": 100,
+    "logRange": 9000
+  },
+  "contracts": {
+    "PhylaxMailbox": {
+      "address": "0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742",
+      "block": 11092422
+    },
+    "WardenAccount": {
+      "address": "0xb4666667c17f45c82186afe3b1f1058ce47ff74f",
+      "block": 11092431
+    },
+    "PhylaxVault": {
+      "address": "0x8078bfa8f157c81198bef4964d43dfb3249e14bc",
+      "block": 11092432
+    },
+    "WardenFactory": {
+      "address": "0x5068600d61a27ab9f6948b4efc4b503464984943",
+      "block": 11092428
+    },
+    "KeyRegistry": {
+      "address": "0x351391c176bf6ab953592ce315b0f73ed36c7654",
+      "block": 11092423
+    },
+    "PqMultisig": {
+      "address": "0x2963bba0e5de36f091e314aae25fadae3b9c10ee",
+      "block": 11092437
+    },
+    "CrossVmReceipts": {
+      "address": "0xe7d9816af6e377fb02a5e9fe067df721d55b7427",
+      "block": 11092426
+    },
+    "InvoiceBook": {
+      "address": "0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4",
+      "block": 11092425
+    },
+    "PhylaxToken": {
+      "address": "0x4848cf5f9d6a17ba08dfefe80dcf09c640d2b620",
+      "block": 11092424
+    },
+    "PqStream": {
+      "address": "0xaaa4ce10d2bcfded54a46bef7688437070dc4563",
+      "block": 11092441
+    },
+    "PqEscrow": {
+      "address": "0x7ceb9125bc9060d346139d0380795af52103dce5",
+      "block": 11092442
+    },
+    "PqTimelock": {
+      "address": "0xf7b4ac13fed475c3f24bce9cea860c72bf484678",
+      "block": 11092444
+    },
+    "PqRecovery": {
+      "address": "0xd4e89b265b3d927d6304a10ea8ddef2f6bee617d",
+      "block": 11092445
+    },
+    "PqNotary": {
+      "address": "0x88e36eb4bea0ee9d5bc08d50e4a4f1889789d535",
+      "block": 11092443
+    }
+  },
+  "nativeReceiptsContract": "qor1xjayq5ev55tkzpml9klxwyshr7gdrha0nurha9jhm0f0gdckksgs3gltw8"
+}
