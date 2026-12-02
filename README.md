@@ -15,8 +15,8 @@ Built for **Build Before Q-Day** (QoreChain Developer Fest). Everything runs on 
 | Project | Category | Read this | Cover |
 |---|---|---|---|
 | **Warden**: an AI agent that cannot overspend | Post-Quantum AI Agents | [warden/README.md](warden/README.md) | [media/warden.png](media/warden.png) |
-| **Vault & Multisig**: a stolen key moves pocket change | Post-Quantum dApp | [vault/README.md](vault/README.md) | [media/vault.png](media/vault.png) |
-| **Seal**: mail only its recipient can open | Encrypted Apps | [seal/README.md](seal/README.md) | [media/seal.png](media/seal.png) |
+| **Vault & Multisig**: a stolen key moves pocket change | Post-Quantum dApp | [vault/README.md](vault/README.md) (entry repo: [pextacy/phylax-vault](https://github.com/pextacy/phylax-vault)) | [media/vault.png](media/vault.png) |
+| **Seal**: mail only its recipient can open | Encrypted Apps | [seal/README.md](seal/README.md) (entry repo: [pextacy/phylax-seal](https://github.com/pextacy/phylax-seal)) | [media/seal.png](media/seal.png) |
 | **Cross-VM receipts**: one transaction, two virtual machines | Cross-VM | [below](#cross-vm-receipts) | [media/crossvm.png](media/crossvm.png) |
 
 The three projects share one core: the TypeScript library in [`core/`](core/src) and the Solidity base [`PqGuard`](contracts/src/PqGuard.sol). Every Phylax contract that takes a PQ approval inherits `PqGuard`.
