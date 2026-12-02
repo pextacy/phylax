@@ -4,7 +4,7 @@
 
 ![Seal](../media/seal.png)
 
-**Demo video** (silent, recorded live on the testnet): [phylax-seal-demo.mp4](https://pextacy.github.io/phylax/video/phylax-seal-demo.mp4)
+**Demo video** (narrated, recorded live on the testnet): [phylax-seal-demo.mp4](https://pextacy.github.io/phylax/video/phylax-seal-demo.mp4)
 
 Part of the [Phylax](../README.md) monorepo. It shares the core in [`core/`](../core/src).
 
