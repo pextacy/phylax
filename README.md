@@ -34,7 +34,7 @@ Requirements: Node 20+, [Foundry](https://book.getfoundry.sh) (for contract test
 ```bash
 npm install
 npm test                          # 96 TypeScript tests (anvil-backed ones run if anvil is installed)
-cd contracts && forge test        # 401 Foundry tests
+cd contracts && forge test        # 402 Foundry tests
 cd .. && npm run web              # the web app (Warden, Vault, Multisig, Seal, Pro) on http://localhost:5173
 ```
 
@@ -62,7 +62,7 @@ npm run doctor                            # read-only health check
 | WardenFactory | [`0x5068600d61a27ab9f6948b4efc4b503464984943`](https://explore.qore.network/address/0x5068600d61a27ab9f6948b4efc4b503464984943?network=testnet) | Warden |
 | InvoiceBook | [`0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4`](https://explore.qore.network/address/0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4?network=testnet) | Warden |
 | CrossVmReceipts | [`0xe7d9816af6e377fb02a5e9fe067df721d55b7427`](https://explore.qore.network/address/0xe7d9816af6e377fb02a5e9fe067df721d55b7427?network=testnet) | Warden, Cross-VM |
-| PhylaxVault | [`0x8078bfa8f157c81198bef4964d43dfb3249e14bc`](https://explore.qore.network/address/0x8078bfa8f157c81198bef4964d43dfb3249e14bc?network=testnet) | Vault |
+| PhylaxVault | [`0x369afee83281c1b61022623673c6ecb7c4b8e9f3`](https://explore.qore.network/address/0x369afee83281c1b61022623673c6ecb7c4b8e9f3?network=testnet) | Vault |
 | PqMultisig | [`0x2963bba0e5de36f091e314aae25fadae3b9c10ee`](https://explore.qore.network/address/0x2963bba0e5de36f091e314aae25fadae3b9c10ee?network=testnet) | Vault |
 | PhylaxToken (pUSD test token) | [`0x4848cf5f9d6a17ba08dfefe80dcf09c640d2b620`](https://explore.qore.network/address/0x4848cf5f9d6a17ba08dfefe80dcf09c640d2b620?network=testnet) | Vault |
 | PhylaxMailbox | [`0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742`](https://explore.qore.network/address/0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742?network=testnet) | Seal, Warden messages |

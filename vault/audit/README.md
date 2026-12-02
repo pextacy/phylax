@@ -2,7 +2,7 @@
 
 The Post-Quantum dApp category requires a two-stage audit with QoreChain's AI audit tool (QCAI).
 
-**Status:** in progress.
+**Status:** stage 1 done (score 82): one finding fixed, the others answered. Stage 2 is in progress. Details are in [AUDIT.md](AUDIT.md).
 
 ## How it is run
 

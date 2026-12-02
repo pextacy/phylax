@@ -156,9 +156,11 @@ contract PhylaxVaultTest is PqTest {
         uint256 d = block.timestamp + 600;
         v.proposeGuardian(guardian2, d, _g(guardian, v.ACTION_PROPOSE_GUARDIAN(), abi.encode(guardian2), d));
         assertEq(v.pendingGuardian(), guardian2);
+        vm.prank(owner);
         vm.expectRevert(abi.encodeWithSelector(PhylaxVault.TimelockActive.selector, uint64(block.timestamp + 1 hours)));
         v.activateGuardian();
         vm.warp(block.timestamp + 1 hours);
+        vm.prank(owner);
         v.activateGuardian();
         assertEq(v.guardian(), guardian2);
         // the old guardian's approvals are now worthless
@@ -190,8 +192,30 @@ contract PhylaxVaultTest is PqTest {
         v.cancelGuardian(d, _g(guardian, v.ACTION_CANCEL_GUARDIAN(), abi.encode(guardian2), d));
         assertEq(v.pendingGuardian(), address(0));
         vm.warp(block.timestamp + 2 hours);
+        vm.prank(owner);
         vm.expectRevert(PhylaxVault.NoPendingGuardian.selector);
         v.activateGuardian();
+    }
+
+    /// QCAI stage 1, finding 1: a stranger cannot finalise a rotation; the owner,
+    /// the current guardian and the incoming guardian can.
+    function test_rotation_activateOnlyByOwnerOrGuardians() public {
+        uint256 d = block.timestamp + 600;
+        v.proposeGuardian(guardian2, d, _g(guardian, v.ACTION_PROPOSE_GUARDIAN(), abi.encode(guardian2), d));
+        vm.warp(block.timestamp + 1 hours);
+        vm.prank(mallory);
+        vm.expectRevert(PhylaxVault.NotOwnerOrGuardian.selector);
+        v.activateGuardian();
+        assertEq(v.guardian(), guardian);
+
+        uint256 snap = vm.snapshotState();
+        vm.prank(guardian);
+        v.activateGuardian();
+        assertEq(v.guardian(), guardian2);
+        vm.revertToState(snap);
+        vm.prank(guardian2);
+        v.activateGuardian();
+        assertEq(v.guardian(), guardian2);
     }
 
     // ------------------------------------------------------------ params

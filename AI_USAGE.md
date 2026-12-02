@@ -22,7 +22,7 @@ Phylax is an AI-native build: it was built with an AI coding agent, and AI also 
    - the web app.
    
    It ran each piece against the testnet as it went.
-4. **Test (AI).** 401 Foundry tests and 96 TypeScript tests. They include local-chain (anvil) tests that check the client-side encodings against the deployed bytecode, and end-to-end demo scripts that run every flow on the testnet with real ML-DSA-87 signatures.
+4. **Test (AI).** 402 Foundry tests and 96 TypeScript tests. They include local-chain (anvil) tests that check the client-side encodings against the deployed bytecode, and end-to-end demo scripts that run every flow on the testnet with real ML-DSA-87 signatures.
 5. **Review (AI, two passes).**
    - Five parallel reviewers audited the contracts and the TypeScript.
    - Two more independent reviewers then checked the fixes for regressions.

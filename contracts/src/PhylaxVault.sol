@@ -140,6 +140,7 @@ contract PhylaxVault is PqGuard {
     error TransferFailed();
     error Reentrancy();
     error NoPendingGuardian();
+    error NotOwnerOrGuardian();
     error TimelockActive(uint64 eta);
     error TimelockTooLong(uint64 timelock);
     error ZeroAddress();
@@ -369,10 +370,13 @@ contract PhylaxVault is PqGuard {
         emit GuardianCancelled(p);
     }
 
-    /// Anyone may finalise a rotation once its timelock has passed.
+    /// Finalise a rotation once its timelock has passed. The rotation itself was
+    /// approved with the guardian's ML-DSA-87 signature; only the owner, the current
+    /// guardian or the incoming guardian may finalise it (QCAI stage 1, finding 1).
     function activateGuardian() external {
         address p = pendingGuardian;
         if (p == address(0)) revert NoPendingGuardian();
+        if (msg.sender != owner && msg.sender != guardian && msg.sender != p) revert NotOwnerOrGuardian();
         if (block.timestamp < pendingGuardianEta) revert TimelockActive(pendingGuardianEta);
         // A guardian without a live key would lock every PQ path (and, while frozen, the vault).
         _pqKey(p);
