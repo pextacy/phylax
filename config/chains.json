@@ -9,6 +9,7 @@
     "evmRpc": "https://evm-testnet.qore.host",
     "explorerTx": "https://explore.qore.network/tx/",
     "explorerAddress": "https://explore.qore.network/address/",
+    "explorerQuery": "?network=testnet",
     "faucet": "https://dashboard.qorechain.io/faucet",
     "baseFeeGwei": 100,
     "logRange": 9000

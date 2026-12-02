@@ -33,12 +33,12 @@ Part of the [Phylax](../README.md) monorepo. It shares the core in [`core/`](../
 
 | What happened | Transaction |
 |---|---|
-| Bob's recipient card published (secp256k1 + ML-DSA-87 signed) | [0xef27794a…fa2d](https://explore.qore.network/tx/0xef27794adb562ebb43847617f1f83fe4ee8d5ac48a486501298ab244cb09fa2d) |
-| Bob's keys bound in the EVM KeyRegistry, ML-DSA-87 approval checked by `pqcVerify` | [0x5f1e8f35…d653](https://explore.qore.network/tx/0x5f1e8f35c4582ac3d254cc3204a922f84cecf9ee71fefd5de881f8b1b8b1d653) |
-| A sealed message to bob (only ciphertext on chain) | [0xb0e062ee…99e0](https://explore.qore.network/tx/0xb0e062ee767517af155b22400a98b6d0abab217c9c8402621e663211602d99e0) |
-| An anonymous envelope to two recipients | [0x9bbf0c65…f618](https://explore.qore.network/tx/0x9bbf0c65f277e3df9ca80557a18f4a5345b8a54578361213f2b45f5e5977f618) |
-| A 100 KB file: manifest + 3 chunks, then byte-identical after reassembly | [manifest 0xcee1db24…2f03](https://explore.qore.network/tx/0xcee1db242d9f2e81e942d130c236072dbaa23090907a58de51f9504b74652f03), [chunk 1](https://explore.qore.network/tx/0xfc2068003c78789e6bbf18f7d531cbb5b3f8063f8c4ed5267bec7f45ee344495), [chunk 2](https://explore.qore.network/tx/0xce3178bf7a9786456239e185e026f1de2de695738c2156119a60d07c3da994b9), [chunk 3](https://explore.qore.network/tx/0xc9279bdb598884385de6316b7755bd688089fef4a7fb83d1295a47356cfbe79a) |
-| Bob's on-chain read receipt | [0x6f0804e9…0807](https://explore.qore.network/tx/0x6f0804e918cfe1fa83ff2412989de5b7ec45f2ba47af825c2607a58622880807) |
+| Bob's recipient card published (secp256k1 + ML-DSA-87 signed) | [0xef27794a…fa2d](https://explore.qore.network/tx/0xef27794adb562ebb43847617f1f83fe4ee8d5ac48a486501298ab244cb09fa2d?network=testnet) |
+| Bob's keys bound in the EVM KeyRegistry, ML-DSA-87 approval checked by `pqcVerify` | [0x5f1e8f35…d653](https://explore.qore.network/tx/0x5f1e8f35c4582ac3d254cc3204a922f84cecf9ee71fefd5de881f8b1b8b1d653?network=testnet) |
+| A sealed message to bob (only ciphertext on chain) | [0xb0e062ee…99e0](https://explore.qore.network/tx/0xb0e062ee767517af155b22400a98b6d0abab217c9c8402621e663211602d99e0?network=testnet) |
+| An anonymous envelope to two recipients | [0x9bbf0c65…f618](https://explore.qore.network/tx/0x9bbf0c65f277e3df9ca80557a18f4a5345b8a54578361213f2b45f5e5977f618?network=testnet) |
+| A 100 KB file: manifest + 3 chunks, then byte-identical after reassembly | [manifest 0xcee1db24…2f03](https://explore.qore.network/tx/0xcee1db242d9f2e81e942d130c236072dbaa23090907a58de51f9504b74652f03?network=testnet), [chunk 1](https://explore.qore.network/tx/0xfc2068003c78789e6bbf18f7d531cbb5b3f8063f8c4ed5267bec7f45ee344495?network=testnet), [chunk 2](https://explore.qore.network/tx/0xce3178bf7a9786456239e185e026f1de2de695738c2156119a60d07c3da994b9?network=testnet), [chunk 3](https://explore.qore.network/tx/0xc9279bdb598884385de6316b7755bd688089fef4a7fb83d1295a47356cfbe79a?network=testnet) |
+| Bob's on-chain read receipt | [0x6f0804e9…0807](https://explore.qore.network/tx/0x6f0804e918cfe1fa83ff2412989de5b7ec45f2ba47af825c2607a58622880807?network=testnet) |
 
 The demo then shows three refusals:
 - a tampered envelope is refused (AES-256-GCM authentication);
@@ -47,7 +47,7 @@ The demo then shows three refusals:
 
 Finally bob rotates his sealing key, and both new and old mail open.
 
-Contracts: PhylaxMailbox [`0x1d8a…7742`](https://explore.qore.network/address/0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742), KeyRegistry [`0x3513…7654`](https://explore.qore.network/address/0x351391c176bf6ab953592ce315b0f73ed36c7654).
+Contracts: PhylaxMailbox [`0x1d8a…7742`](https://explore.qore.network/address/0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742?network=testnet), KeyRegistry [`0x3513…7654`](https://explore.qore.network/address/0x351391c176bf6ab953592ce315b0f73ed36c7654?network=testnet).
 
 ## Run it
 

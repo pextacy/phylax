@@ -58,20 +58,20 @@ npm run doctor                            # read-only health check
 
 | Contract | Address | Used by |
 |---|---|---|
-| WardenAccount | [`0xb4666667c17f45c82186afe3b1f1058ce47ff74f`](https://explore.qore.network/address/0xb4666667c17f45c82186afe3b1f1058ce47ff74f) | Warden |
-| WardenFactory | [`0x5068600d61a27ab9f6948b4efc4b503464984943`](https://explore.qore.network/address/0x5068600d61a27ab9f6948b4efc4b503464984943) | Warden |
-| InvoiceBook | [`0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4`](https://explore.qore.network/address/0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4) | Warden |
-| CrossVmReceipts | [`0xe7d9816af6e377fb02a5e9fe067df721d55b7427`](https://explore.qore.network/address/0xe7d9816af6e377fb02a5e9fe067df721d55b7427) | Warden, Cross-VM |
-| PhylaxVault | [`0x8078bfa8f157c81198bef4964d43dfb3249e14bc`](https://explore.qore.network/address/0x8078bfa8f157c81198bef4964d43dfb3249e14bc) | Vault |
-| PqMultisig | [`0x2963bba0e5de36f091e314aae25fadae3b9c10ee`](https://explore.qore.network/address/0x2963bba0e5de36f091e314aae25fadae3b9c10ee) | Vault |
-| PhylaxToken (pUSD test token) | [`0x4848cf5f9d6a17ba08dfefe80dcf09c640d2b620`](https://explore.qore.network/address/0x4848cf5f9d6a17ba08dfefe80dcf09c640d2b620) | Vault |
-| PhylaxMailbox | [`0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742`](https://explore.qore.network/address/0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742) | Seal, Warden messages |
-| KeyRegistry | [`0x351391c176bf6ab953592ce315b0f73ed36c7654`](https://explore.qore.network/address/0x351391c176bf6ab953592ce315b0f73ed36c7654) | Seal |
-| PqStream | [`0xaaa4ce10d2bcfded54a46bef7688437070dc4563`](https://explore.qore.network/address/0xaaa4ce10d2bcfded54a46bef7688437070dc4563) | Pro (with Vault) |
-| PqEscrow | [`0x7ceb9125bc9060d346139d0380795af52103dce5`](https://explore.qore.network/address/0x7ceb9125bc9060d346139d0380795af52103dce5) | Pro |
-| PqNotary | [`0x88e36eb4bea0ee9d5bc08d50e4a4f1889789d535`](https://explore.qore.network/address/0x88e36eb4bea0ee9d5bc08d50e4a4f1889789d535) | Pro |
-| PqTimelock | [`0xf7b4ac13fed475c3f24bce9cea860c72bf484678`](https://explore.qore.network/address/0xf7b4ac13fed475c3f24bce9cea860c72bf484678) | Pro |
-| PqRecovery | [`0xd4e89b265b3d927d6304a10ea8ddef2f6bee617d`](https://explore.qore.network/address/0xd4e89b265b3d927d6304a10ea8ddef2f6bee617d) | Pro |
+| WardenAccount | [`0xb4666667c17f45c82186afe3b1f1058ce47ff74f`](https://explore.qore.network/address/0xb4666667c17f45c82186afe3b1f1058ce47ff74f?network=testnet) | Warden |
+| WardenFactory | [`0x5068600d61a27ab9f6948b4efc4b503464984943`](https://explore.qore.network/address/0x5068600d61a27ab9f6948b4efc4b503464984943?network=testnet) | Warden |
+| InvoiceBook | [`0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4`](https://explore.qore.network/address/0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4?network=testnet) | Warden |
+| CrossVmReceipts | [`0xe7d9816af6e377fb02a5e9fe067df721d55b7427`](https://explore.qore.network/address/0xe7d9816af6e377fb02a5e9fe067df721d55b7427?network=testnet) | Warden, Cross-VM |
+| PhylaxVault | [`0x8078bfa8f157c81198bef4964d43dfb3249e14bc`](https://explore.qore.network/address/0x8078bfa8f157c81198bef4964d43dfb3249e14bc?network=testnet) | Vault |
+| PqMultisig | [`0x2963bba0e5de36f091e314aae25fadae3b9c10ee`](https://explore.qore.network/address/0x2963bba0e5de36f091e314aae25fadae3b9c10ee?network=testnet) | Vault |
+| PhylaxToken (pUSD test token) | [`0x4848cf5f9d6a17ba08dfefe80dcf09c640d2b620`](https://explore.qore.network/address/0x4848cf5f9d6a17ba08dfefe80dcf09c640d2b620?network=testnet) | Vault |
+| PhylaxMailbox | [`0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742`](https://explore.qore.network/address/0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742?network=testnet) | Seal, Warden messages |
+| KeyRegistry | [`0x351391c176bf6ab953592ce315b0f73ed36c7654`](https://explore.qore.network/address/0x351391c176bf6ab953592ce315b0f73ed36c7654?network=testnet) | Seal |
+| PqStream | [`0xaaa4ce10d2bcfded54a46bef7688437070dc4563`](https://explore.qore.network/address/0xaaa4ce10d2bcfded54a46bef7688437070dc4563?network=testnet) | Pro (with Vault) |
+| PqEscrow | [`0x7ceb9125bc9060d346139d0380795af52103dce5`](https://explore.qore.network/address/0x7ceb9125bc9060d346139d0380795af52103dce5?network=testnet) | Pro |
+| PqNotary | [`0x88e36eb4bea0ee9d5bc08d50e4a4f1889789d535`](https://explore.qore.network/address/0x88e36eb4bea0ee9d5bc08d50e4a4f1889789d535?network=testnet) | Pro |
+| PqTimelock | [`0xf7b4ac13fed475c3f24bce9cea860c72bf484678`](https://explore.qore.network/address/0xf7b4ac13fed475c3f24bce9cea860c72bf484678?network=testnet) | Pro |
+| PqRecovery | [`0xd4e89b265b3d927d6304a10ea8ddef2f6bee617d`](https://explore.qore.network/address/0xd4e89b265b3d927d6304a10ea8ddef2f6bee617d?network=testnet) | Pro |
 
 The same list, with deployment blocks, is in [config/chains.json](config/chains.json).
 
@@ -81,7 +81,7 @@ The same list, with deployment blocks, is in [config/chains.json](config/chains.
 
 - [x] **EVM contract calls an approved Native contract:** [`CrossVmReceipts.pay`](contracts/src/CrossVmReceipts.sol#L54) pays a vendor on the EVM side and writes a receipt into `qor1xjayq5ev55tkzpml9klxwyshr7gdrha0nurha9jhm0f0gdckksgs3gltw8` through the CrossVM bridge precompile `0x…0901`.
 - [x] **Atomic:** a Native failure reverts the payment, and a failed transfer reverts the Native receipt. Both are covered by Foundry tests ([CrossVmReceipts.t.sol](contracts/test/CrossVmReceipts.t.sol), 11 tests).
-- [x] **Shown on the testnet:** [tx `0xf015f0ad…04aa`](https://explore.qore.network/tx/0xf015f0ad926cc1b5d8eb694a01a73f0fa0549010429d3d96d24458e5832804aa) paid 0.01 QOR and the Native contract replied `{"id":138,…,"note":"phylax:XVM-MX6BS414:10000000000000000:0x2068…25cf","height":11155709}`.
+- [x] **Shown on the testnet:** [tx `0xf015f0ad…04aa`](https://explore.qore.network/tx/0xf015f0ad926cc1b5d8eb694a01a73f0fa0549010429d3d96d24458e5832804aa?network=testnet) paid 0.01 QOR and the Native contract replied `{"id":138,…,"note":"phylax:XVM-MX6BS414:10000000000000000:0x2068…25cf","height":11155709}`.
 - [x] **Input cannot break the Native message:** invoice ids are checked character by character, so the JSON note cannot be injected into.
 - Run it: `bash scripts/testnet-demo.sh crossvm` ([scripts/crossvm-demo.ts](scripts/crossvm-demo.ts)). The Warden agent also pays through it (`--rail crossvm`); on that rail the agent checks the payee against the vendor list itself, because the account's allow-list only sees `CrossVmReceipts`.
 

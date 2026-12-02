@@ -25,12 +25,12 @@ Part of the [Phylax](../README.md) monorepo. It shares the core in [`core/`](../
 
 | What happened | Transaction |
 |---|---|
-| Classical withdrawal of 0.05 QOR (below the 0.1 QOR threshold) with the owner's ECDSA key | [0x1621a9da…c42c](https://explore.qore.network/tx/0x1621a9da8882d4c43c5b291e3500e99e8139ce3865d0df77203053cf5865c42c) |
-| 0.5 QOR withdrawal with the guardian's ML-DSA-87 approval, verified by `pqcVerify` | [0xddac4a34…1771](https://explore.qore.network/tx/0xddac4a34342c5a2edfbd4f98fbf674ac6fe2865f8d2ddce2a8cab3c406411771) |
-| Guardian rotation proposed (PQ-approved, time-locked) | [0xbcc1a918…85be](https://explore.qore.network/tx/0xbcc1a91858819411e96a1f693f64f4bb83932df256f6ddf7a1ab32a555a885be) |
-| Rotation cancelled before the timelock | [0xaa7cae82…ee07](https://explore.qore.network/tx/0xaa7cae8261f15bcdae9ae127e61506f08b1980e27138d31680c0aa53be80ee07) |
-| 2-of-3 multisig payment, two ML-DSA-87 signatures verified on chain | [0x7839a683…c783](https://explore.qore.network/tx/0x7839a6835668f2d2e1e0fd3c6ee86cb26854e1840f9fdf0292cfb98d3787c783) |
-| Pro: a stream paused, resumed and cancelled, an escrow released, a document attested, co-signed and revoked, each with ML-DSA-87 | e.g. [stream pause 0x07036e96…49d8](https://explore.qore.network/tx/0x07036e960eef72040f8469678364a2414db57bbd3aef7772ee3165331a0749d8), [escrow release 0x8d1e67bd…06a1](https://explore.qore.network/tx/0x8d1e67bda7165e92c8f6e4ce023ed4f73934dea2b6acff0c92651218c68906a1), [attest 0xaedd680d…410f](https://explore.qore.network/tx/0xaedd680d5e464191a9236d7c7d4cd75a4b52fd676c45b9d249ded24464ac410f) |
+| Classical withdrawal of 0.05 QOR (below the 0.1 QOR threshold) with the owner's ECDSA key | [0x1621a9da…c42c](https://explore.qore.network/tx/0x1621a9da8882d4c43c5b291e3500e99e8139ce3865d0df77203053cf5865c42c?network=testnet) |
+| 0.5 QOR withdrawal with the guardian's ML-DSA-87 approval, verified by `pqcVerify` | [0xddac4a34…1771](https://explore.qore.network/tx/0xddac4a34342c5a2edfbd4f98fbf674ac6fe2865f8d2ddce2a8cab3c406411771?network=testnet) |
+| Guardian rotation proposed (PQ-approved, time-locked) | [0xbcc1a918…85be](https://explore.qore.network/tx/0xbcc1a91858819411e96a1f693f64f4bb83932df256f6ddf7a1ab32a555a885be?network=testnet) |
+| Rotation cancelled before the timelock | [0xaa7cae82…ee07](https://explore.qore.network/tx/0xaa7cae8261f15bcdae9ae127e61506f08b1980e27138d31680c0aa53be80ee07?network=testnet) |
+| 2-of-3 multisig payment, two ML-DSA-87 signatures verified on chain | [0x7839a683…c783](https://explore.qore.network/tx/0x7839a6835668f2d2e1e0fd3c6ee86cb26854e1840f9fdf0292cfb98d3787c783?network=testnet) |
+| Pro: a stream paused, resumed and cancelled, an escrow released, a document attested, co-signed and revoked, each with ML-DSA-87 | e.g. [stream pause 0x07036e96…49d8](https://explore.qore.network/tx/0x07036e960eef72040f8469678364a2414db57bbd3aef7772ee3165331a0749d8?network=testnet), [escrow release 0x8d1e67bd…06a1](https://explore.qore.network/tx/0x8d1e67bda7165e92c8f6e4ce023ed4f73934dea2b6acff0c92651218c68906a1?network=testnet), [attest 0xaedd680d…410f](https://explore.qore.network/tx/0xaedd680d5e464191a9236d7c7d4cd75a4b52fd676c45b9d249ded24464ac410f?network=testnet) |
 
 The demo also simulates attacks against the live contracts and shows each refused (`BadPqSignature`):
 - the owner's ECDSA key with a forged ML-DSA-87 approval;
@@ -40,7 +40,7 @@ The demo also simulates attacks against the live contracts and shows each refuse
 - the same approval replayed;
 - a multisig payment with one forged guardian signature.
 
-Contracts: PhylaxVault [`0x8078…14bc`](https://explore.qore.network/address/0x8078bfa8f157c81198bef4964d43dfb3249e14bc), PqMultisig [`0x2963…10ee`](https://explore.qore.network/address/0x2963bba0e5de36f091e314aae25fadae3b9c10ee), and the Pro contracts listed in the [main README](../README.md#deployed-contracts-qorechain-testnet).
+Contracts: PhylaxVault [`0x8078…14bc`](https://explore.qore.network/address/0x8078bfa8f157c81198bef4964d43dfb3249e14bc?network=testnet), PqMultisig [`0x2963…10ee`](https://explore.qore.network/address/0x2963bba0e5de36f091e314aae25fadae3b9c10ee?network=testnet), and the Pro contracts listed in the [main README](../README.md#deployed-contracts-qorechain-testnet).
 
 ## Run it
 

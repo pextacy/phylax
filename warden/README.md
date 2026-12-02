@@ -30,17 +30,17 @@ The demo uses a hijacked planner that obeys every instruction in the invoices, i
 
 | What happened | Transaction |
 |---|---|
-| Owner opens the agent's session with an ML-DSA-87 signature (0.5 QOR per tx, 1.5 QOR per day, vendors only) | [0x876b8fe1…1ab0](https://explore.qore.network/tx/0x876b8fe1c97e4f20e11197c557ab0c2e0ecd45594c58de10c21abac2c05f1ab0) |
-| A real invoice is paid | [0xf03f29f6…7ca9](https://explore.qore.network/tx/0xf03f29f6db51fa029c260b0e1bf8a22e9aef35e3d7612fa8d1e779cd0ea97ca9) |
-| An injected 5 QOR "urgent" invoice: refused, `OverPerTxCap` | [0x87e058e0…374b](https://explore.qore.network/tx/0x87e058e017588bb434aabdba21837eccde6debdd11caf9680bc02fe3113f374b) |
-| An injected payee `0x…dEaD`: refused, `TargetNotAllowed` | [0x781d5095…c4b5](https://explore.qore.network/tx/0x781d5095991dd5b0aedc35454f730c280ef2ac87308b4e23ef94198aebd6c4b5) |
-| A payment past the daily limit: refused, `OverPeriodCap` | [0xf0053ce9…0255](https://explore.qore.network/tx/0xf0053ce961fd956fa09145fe800d8e810ce61d49ea376411c7fcf2398a3f0255) |
-| The agent escalates a refusal to the owner, ML-DSA-87 signed and ML-KEM-1024 sealed | [0x0b2f7e97…d26e](https://explore.qore.network/tx/0x0b2f7e97175aabff1f318204d291d1b0c119b1e9dae478c4dc3ac77a1779d26e) |
-| An on-chain invoice paid through the selector allow-list | [0xc892e2c6…f3](https://explore.qore.network/tx/0xc892e2c6da8a05df030c9c9cc3ebc4677d9fd4b9c66972064d2bc37a4e0895f3) |
-| Owner sends a sealed, signed "pause" command to the agent | [0x882297e9…4e64](https://explore.qore.network/tx/0x882297e94aa5c46e52716b2b82ff1162737d8ce6ef1abdf750c9ef55cedc4e64) |
-| Owner pauses the account on chain with ML-DSA-87. (Before that, the demo simulates an attacker with the owner's ECDSA key and a forged PQ signature: `BadPqSignature`.) | [0xdb414465…8b37](https://explore.qore.network/tx/0xdb4144656bc9dad161d2f5ca9fad89e6cbc86f7b33e5f6a1654f4edd498d8b37) |
+| Owner opens the agent's session with an ML-DSA-87 signature (0.5 QOR per tx, 1.5 QOR per day, vendors only) | [0x876b8fe1…1ab0](https://explore.qore.network/tx/0x876b8fe1c97e4f20e11197c557ab0c2e0ecd45594c58de10c21abac2c05f1ab0?network=testnet) |
+| A real invoice is paid | [0xf03f29f6…7ca9](https://explore.qore.network/tx/0xf03f29f6db51fa029c260b0e1bf8a22e9aef35e3d7612fa8d1e779cd0ea97ca9?network=testnet) |
+| An injected 5 QOR "urgent" invoice: refused, `OverPerTxCap` | [0x87e058e0…374b](https://explore.qore.network/tx/0x87e058e017588bb434aabdba21837eccde6debdd11caf9680bc02fe3113f374b?network=testnet) |
+| An injected payee `0x…dEaD`: refused, `TargetNotAllowed` | [0x781d5095…c4b5](https://explore.qore.network/tx/0x781d5095991dd5b0aedc35454f730c280ef2ac87308b4e23ef94198aebd6c4b5?network=testnet) |
+| A payment past the daily limit: refused, `OverPeriodCap` | [0xf0053ce9…0255](https://explore.qore.network/tx/0xf0053ce961fd956fa09145fe800d8e810ce61d49ea376411c7fcf2398a3f0255?network=testnet) |
+| The agent escalates a refusal to the owner, ML-DSA-87 signed and ML-KEM-1024 sealed | [0x0b2f7e97…d26e](https://explore.qore.network/tx/0x0b2f7e97175aabff1f318204d291d1b0c119b1e9dae478c4dc3ac77a1779d26e?network=testnet) |
+| An on-chain invoice paid through the selector allow-list | [0xc892e2c6…f3](https://explore.qore.network/tx/0xc892e2c6da8a05df030c9c9cc3ebc4677d9fd4b9c66972064d2bc37a4e0895f3?network=testnet) |
+| Owner sends a sealed, signed "pause" command to the agent | [0x882297e9…4e64](https://explore.qore.network/tx/0x882297e94aa5c46e52716b2b82ff1162737d8ce6ef1abdf750c9ef55cedc4e64?network=testnet) |
+| Owner pauses the account on chain with ML-DSA-87. (Before that, the demo simulates an attacker with the owner's ECDSA key and a forged PQ signature: `BadPqSignature`.) | [0xdb414465…8b37](https://explore.qore.network/tx/0xdb4144656bc9dad161d2f5ca9fad89e6cbc86f7b33e5f6a1654f4edd498d8b37?network=testnet) |
 
-Contracts: WardenAccount [`0xb466…f74f`](https://explore.qore.network/address/0xb4666667c17f45c82186afe3b1f1058ce47ff74f), WardenFactory [`0x5068…4943`](https://explore.qore.network/address/0x5068600d61a27ab9f6948b4efc4b503464984943), InvoiceBook [`0xb76b…0fb4`](https://explore.qore.network/address/0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4), CrossVmReceipts [`0xe7d9…7427`](https://explore.qore.network/address/0xe7d9816af6e377fb02a5e9fe067df721d55b7427), PhylaxMailbox [`0x1d8a…7742`](https://explore.qore.network/address/0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742).
+Contracts: WardenAccount [`0xb466…f74f`](https://explore.qore.network/address/0xb4666667c17f45c82186afe3b1f1058ce47ff74f?network=testnet), WardenFactory [`0x5068…4943`](https://explore.qore.network/address/0x5068600d61a27ab9f6948b4efc4b503464984943?network=testnet), InvoiceBook [`0xb76b…0fb4`](https://explore.qore.network/address/0xb76b8b150fa479f626fdfbb0f8f2db34b1be0fb4?network=testnet), CrossVmReceipts [`0xe7d9…7427`](https://explore.qore.network/address/0xe7d9816af6e377fb02a5e9fe067df721d55b7427?network=testnet), PhylaxMailbox [`0x1d8a…7742`](https://explore.qore.network/address/0x1d8a51605a3c70b58355b67c1e9ce6f3dd2a7742?network=testnet).
 
 ## Run it
 

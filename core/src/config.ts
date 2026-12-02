@@ -11,6 +11,8 @@ export interface NetworkConfig {
   evmRpc: string;
   explorerTx: string;
   explorerAddress: string;
+  /** Appended to explorer links: the explorer opens on mainnet unless told otherwise. */
+  explorerQuery?: string;
   faucet: string;
   baseFeeGwei: number;
   logRange: number;
@@ -55,5 +57,5 @@ function envOr(key: string, fallback: string): string {
 /** The governance-approved Native receipts contract the Cross-VM router writes to. */
 export const NATIVE_RECEIPTS: string = (chains as { nativeReceiptsContract?: string }).nativeReceiptsContract ?? "";
 
-export const txLink = (hash: string) => `${NETWORK.explorerTx}${hash}`;
-export const addressLink = (addr: string) => `${NETWORK.explorerAddress}${addr}`;
+export const txLink = (hash: string) => `${NETWORK.explorerTx}${hash}${NETWORK.explorerQuery ?? ""}`;
+export const addressLink = (addr: string) => `${NETWORK.explorerAddress}${addr}${NETWORK.explorerQuery ?? ""}`;
